@@ -1,0 +1,40 @@
+
+.top-bar{
+    width: 100%;
+    background-color: rgb(48, 48, 44);
+    color: #ddd;
+}
+.top-bar .container{
+    width: 100%;
+    justify-content: space-between;
+    padding: 4px 0;
+}
+
+.top-bar .container p{
+    color: #eee;
+}
+.top-bar .container .emails i, .top-bar .container .phones i{
+    margin-right: 1rem;
+}
+.top-bar .container p{
+    display: inline;
+}
+.top-bar .container .socials{
+    gap: 1rem;
+    align-items: flex-end;
+}
+.top-bar .container .socials i{
+    font-size: 18px;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+@media (max-width: 800px) {
+    .top-bar{
+        display: none;
+    }
+}

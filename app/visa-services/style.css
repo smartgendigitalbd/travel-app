@@ -1,0 +1,121 @@
+/* Page Wrapper */
+.visa-page {
+  width: 100%;
+  background: #f8faff;
+  padding-bottom: 60px;
+}
+
+/* Hero Section */
+.visa-hero {
+    width: 100vw;
+  text-align: center;
+  padding: 100px;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("/images/visa-banner.jpg") center/cover no-repeat;
+  color: #fff;
+}
+
+.visa-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.visa-hero p {
+  font-size: 2rem;
+  margin-top: 10px;
+  opacity: 0.9;
+  color: #fff;
+  background-color: rgba(72, 110, 133, 0.5);
+  padding: 10px 0;
+}
+
+/* Container */
+.visa-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.visa-container h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.visa-subtitle {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Visa Grid */
+.visa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.visa-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  text-align: left;
+}
+
+.visa-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+}
+
+.visa-card h3 {
+  margin-bottom: 8px;
+  color: #0a4d8c;
+  font-size: 1.3rem;
+}
+
+.visa-card p {
+  color: #444;
+}
+
+/* CTA Section */
+.visa-cta {
+  text-align: center;
+  margin-top: 60px;
+  padding: 50px 20px;
+  background: #0a4d8c;
+  color: #fff;
+}
+
+.visa-cta h2 {
+  font-size: 2rem;
+}
+
+.visa-cta p {
+  margin-top: 10px;
+  opacity: 0.9;
+  color: #fff;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: #fff;
+  color: #0a4d8c;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  background: #e8eef7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .visa-hero h1 {
+    font-size: 2.2rem;
+  }
+}

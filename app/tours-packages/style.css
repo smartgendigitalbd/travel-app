@@ -1,0 +1,30 @@
+/* Page Wrapper */
+.visa-page {
+  width: 100%;
+  background: #f8faff;
+  padding-bottom: 60px;
+}
+
+/* Hero Section */
+.visa-hero {
+    width: 100vw;
+  text-align: center;
+  padding: 100px 0;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("/images/tour-banner.jpg") center/cover no-repeat;
+  color: #fff;
+}
+
+.visa-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.visa-hero p {
+  font-size: 2rem;
+  margin-top: 10px;
+  opacity: 0.9;
+  color: #fff;
+  background-color: rgba(72, 133, 100, 0.5);
+  padding: 10px 0;
+}

@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/contact-us/page.jsx", "components/PackageList.jsx"  ],
   "exclude": ["node_modules"]
 }

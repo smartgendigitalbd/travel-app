@@ -1,0 +1,117 @@
+/*----------Hero ---------*/
+
+
+.hero{
+    background-image: url("/images/Hero.jpg");
+    object-fit: cover;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+
+.hero .hero-texts{
+    width: 100%;
+    justify-content: flex-end;
+    height: fit-content;
+}
+
+
+@media (max-width: 800px) {
+    .hero{
+        height: 600px;
+        background-size: 280%;
+    }
+}
+
+
+
+/*------------Newsletter----------*/
+
+.newsletter-container{
+    background-image: url( "/images/travel-banner.jpg");
+    height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    
+}
+
+.newsletter .texts{
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #fff;
+    height: 300px;
+    width: 800px;
+    position: relative;
+    z-index: 3;
+}
+.newsletter .texts::before{
+    content: "";
+    background-color: rgba(89, 135, 143, 0.808);
+    height: 300px;
+    width: 800px;
+    filter: blur(5px);
+    position: absolute;
+    z-index: -2;
+}
+
+.newsletter .texts h1{
+    font-size: 32px;
+    font-weight: 600;
+    color: white;
+}
+
+.newsletter .texts h2{
+    font-size: 24px;
+    font-weight: 400;
+    color: white;
+}
+
+.newsletter .texts form{
+    background: rgba(255, 255, 255, 0.849);
+    height: 50px;
+    width: 80%;
+    margin-top: 2rem;
+    justify-content: space-between;
+    position: relative;
+}
+.newsletter .texts form input{
+    height: 100%;
+    padding: 0 1rem;
+    width: 100%;
+    border: none;
+}
+.newsletter .texts form button{
+    height: 100%;
+    border: none;
+    width: 60px;
+    background-color: #b1b1b1;
+    position: absolute;
+    right: 0;
+}
+.newsletter .texts form button i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+@media (max-width: 800px) {
+    .newsletter .texts{
+    width: 360px;
+    height: 200px;
+    text-align: center;
+}
+
+.newsletter .texts h1{
+    font-size: 18px;
+}
+.newsletter .texts h2{
+    font-size: 16px;
+}
+.newsletter .texts::before{
+    width: 360px;
+    height: 200px;
+}
+}

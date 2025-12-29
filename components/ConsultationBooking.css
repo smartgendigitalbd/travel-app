@@ -1,0 +1,74 @@
+.consultation-box {
+  max-width: 500px;
+  background: rgba(255,255,255,0.08);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin: 40px auto;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 10px 18px;
+  border: none;
+  background: #e8eef7;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  font-size: 24px;
+}
+
+.tabs button.active {
+  background: #0a4d8c;
+  color: #fff;
+}
+
+.tabs button:hover {
+  background: #cfd9e8;
+}
+
+/* Form */
+.consultation-form h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #222;
+}
+
+.consultation-form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #dce3f0;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.consultation-form input:focus {
+  border-color: #0a4d8c;
+  box-shadow: 0 0 5px rgba(10, 77, 140, 0.2);
+}
+
+.consultation-form button {
+  width: 100%;
+  padding: 14px;
+  background: #0a4d8c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.consultation-form button:hover {
+  background: #083b6a;
+}
